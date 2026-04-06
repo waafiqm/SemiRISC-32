@@ -1,0 +1,173 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'memClk'
+Slack : -18.070
+TNS   : -241.582
+
+Type  : Slow 1200mV 85C Model Setup 'cpuClk'
+Slack : -18.031
+TNS   : -1361.981
+
+Type  : Slow 1200mV 85C Model Setup 'cpu1:main_processor|Control_New:control_unit|present_state.state_0'
+Slack : -5.342
+TNS   : -19.952
+
+Type  : Slow 1200mV 85C Model Setup 'cpu1:main_processor|Control_New:control_unit|present_state.state_2'
+Slack : -4.602
+TNS   : -51.880
+
+Type  : Slow 1200mV 85C Model Hold 'cpu1:main_processor|Control_New:control_unit|present_state.state_2'
+Slack : -5.318
+TNS   : -26.548
+
+Type  : Slow 1200mV 85C Model Hold 'cpu1:main_processor|Control_New:control_unit|present_state.state_0'
+Slack : -5.208
+TNS   : -8.683
+
+Type  : Slow 1200mV 85C Model Hold 'cpuClk'
+Slack : -0.388
+TNS   : -0.388
+
+Type  : Slow 1200mV 85C Model Hold 'memClk'
+Slack : 0.577
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Recovery 'cpuClk'
+Slack : -3.221
+TNS   : -209.455
+
+Type  : Slow 1200mV 85C Model Removal 'cpuClk'
+Slack : 0.780
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'cpuClk'
+Slack : -3.000
+TNS   : -180.453
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'memClk'
+Slack : -3.000
+TNS   : -149.147
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'cpu1:main_processor|Control_New:control_unit|present_state.state_2'
+Slack : 0.393
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'cpu1:main_processor|Control_New:control_unit|present_state.state_0'
+Slack : 0.417
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'memClk'
+Slack : -16.615
+TNS   : -215.530
+
+Type  : Slow 1200mV 0C Model Setup 'cpuClk'
+Slack : -16.548
+TNS   : -1237.099
+
+Type  : Slow 1200mV 0C Model Setup 'cpu1:main_processor|Control_New:control_unit|present_state.state_0'
+Slack : -4.854
+TNS   : -18.133
+
+Type  : Slow 1200mV 0C Model Setup 'cpu1:main_processor|Control_New:control_unit|present_state.state_2'
+Slack : -4.274
+TNS   : -48.338
+
+Type  : Slow 1200mV 0C Model Hold 'cpu1:main_processor|Control_New:control_unit|present_state.state_2'
+Slack : -4.732
+TNS   : -22.717
+
+Type  : Slow 1200mV 0C Model Hold 'cpu1:main_processor|Control_New:control_unit|present_state.state_0'
+Slack : -4.659
+TNS   : -7.706
+
+Type  : Slow 1200mV 0C Model Hold 'cpuClk'
+Slack : -0.369
+TNS   : -0.369
+
+Type  : Slow 1200mV 0C Model Hold 'memClk'
+Slack : 0.499
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Recovery 'cpuClk'
+Slack : -2.820
+TNS   : -178.177
+
+Type  : Slow 1200mV 0C Model Removal 'cpuClk'
+Slack : 0.713
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'cpuClk'
+Slack : -3.000
+TNS   : -180.409
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'memClk'
+Slack : -3.000
+TNS   : -147.431
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'cpu1:main_processor|Control_New:control_unit|present_state.state_2'
+Slack : 0.317
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'cpu1:main_processor|Control_New:control_unit|present_state.state_0'
+Slack : 0.382
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'memClk'
+Slack : -8.805
+TNS   : -69.663
+
+Type  : Fast 1200mV 0C Model Setup 'cpuClk'
+Slack : -8.767
+TNS   : -650.328
+
+Type  : Fast 1200mV 0C Model Setup 'cpu1:main_processor|Control_New:control_unit|present_state.state_0'
+Slack : -2.555
+TNS   : -8.571
+
+Type  : Fast 1200mV 0C Model Setup 'cpu1:main_processor|Control_New:control_unit|present_state.state_2'
+Slack : -1.889
+TNS   : -19.494
+
+Type  : Fast 1200mV 0C Model Hold 'cpu1:main_processor|Control_New:control_unit|present_state.state_2'
+Slack : -2.890
+TNS   : -15.965
+
+Type  : Fast 1200mV 0C Model Hold 'cpu1:main_processor|Control_New:control_unit|present_state.state_0'
+Slack : -2.800
+TNS   : -4.742
+
+Type  : Fast 1200mV 0C Model Hold 'cpuClk'
+Slack : -0.399
+TNS   : -0.399
+
+Type  : Fast 1200mV 0C Model Hold 'memClk'
+Slack : -0.169
+TNS   : -0.169
+
+Type  : Fast 1200mV 0C Model Recovery 'cpuClk'
+Slack : -1.203
+TNS   : -72.458
+
+Type  : Fast 1200mV 0C Model Removal 'cpuClk'
+Slack : 0.375
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'cpuClk'
+Slack : -3.000
+TNS   : -148.691
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'memClk'
+Slack : -3.000
+TNS   : -82.256
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'cpu1:main_processor|Control_New:control_unit|present_state.state_2'
+Slack : 0.220
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'cpu1:main_processor|Control_New:control_unit|present_state.state_0'
+Slack : 0.356
+TNS   : 0.000
+
+------------------------------------------------------------
